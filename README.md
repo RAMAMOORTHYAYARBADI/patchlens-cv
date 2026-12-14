@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PatchLens
 
 **PatchLens** is a lightweight, typed Python library for extracting, inspecting, and reconstructing image patches used in computer-vision workflows, including Vision Transformer (ViT) preprocessing experiments.
@@ -149,3 +150,7 @@ See [PUBLISHING.md](PUBLISHING.md) for the TestPyPI-first release procedure and 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+=======
+# patchlens-cv
+A lightweight Python computer vision library for image patch extraction, overlapping patches, edge padding, patch metadata, and image reconstruction. Designed for machine learning, deep learning, and Vision Transformer preprocessing workflows.
+>>>>>>> 145d6c89f5efbe5f7a6467612065e230376a29a8
